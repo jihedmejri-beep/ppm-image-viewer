@@ -1,0 +1,24 @@
+# Compiled binary
+ppm_viewer
+
+# Object files
+*.o
+*.a
+
+# Dependency files
+*.d
+
+# Build directories
+build/
+bin/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
